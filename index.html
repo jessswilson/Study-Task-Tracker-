@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Study Task Tracker</title>
+
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+  <div class="tracker-container">
+
+    <h1>📚 Study Task Tracker</h1>
+
+    <p class="tracker-text">
+      Organize your study goals with drag and drop
+    </p>
+
+    <div class="task-board">
+
+      <!-- COLUMN 1 -->
+      <div class="task-column" id="pendingTasks">
+
+        <div class="column-header">
+          <h2>Pending</h2>
+        </div>
+
+        <div class="task-item" draggable="true">
+          Finish JavaScript Notes
+        </div>
+
+        <div class="task-item" draggable="true">
+          Review CSS Flexbox
+        </div>
+
+      </div>
+
+      <!-- COLUMN 2 -->
+      <div class="task-column" id="workingTasks">
+
+        <div class="column-header">
+          <h2>Currently Studying</h2>
+        </div>
+
+        <div class="task-item" draggable="true">
+          Practice Coding Challenges
+        </div>
+
+      </div>
+
+      <!-- COLUMN 3 -->
+      <div class="task-column" id="completedTasks">
+
+        <div class="column-header">
+          <h2>Completed</h2>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+
+  <script src="script.js"></script>
+
+</body>
+</html> 
